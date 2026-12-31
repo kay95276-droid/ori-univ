@@ -13,13 +13,13 @@ Prérequis : Node.js **22.5 ou plus récent**. L’application utilise `node:sql
 
 Le serveur écoute sur `127.0.0.1` par défaut. Pour un hébergement, configure `HOST`, `PORT`, `DATABASE_PATH`, HTTPS, `NODE_ENV=production` et les secrets. En production, le démarrage refuse le secret de développement. La base SQLite est créée dans `data/ori-univ.sqlite`.
 
-## Déploiement durable sur Render
+## Déploiement gratuit de démonstration sur Render
 
-Le fichier `render.yaml` décrit un service Node dans la région de Francfort, avec HTTPS géré par Render, vérification de santé sur `/api/health` et un disque persistant monté dans `/var/data` pour la base SQLite. Le déploiement automatique se déclenche après les mises à jour de la branche `main`.
+Le fichier `render.yaml` décrit un service Node gratuit dans la région de Francfort, avec HTTPS géré par Render et vérification de santé sur `/api/health`. Le déploiement automatique se déclenche après les mises à jour de la branche `main`.
 
 Dans le tableau de bord Render, crée un Blueprint depuis ce dépôt GitHub privé, puis saisis `ADMIN_EMAIL` et `ADMIN_PASSWORD` dans les champs secrets. Choisis un mot de passe unique d’au moins 10 caractères. Render génère automatiquement `SESSION_SECRET` et fournit l’URL publique après le premier déploiement.
 
-Le service `starter` coûte environ 7 $US par mois; le disque de 1 Go ajoute environ 0,25 $US par mois. Les prix et taxes peuvent varier. Le plan gratuit n’est pas configuré ici, car son système de fichiers est temporaire et supprimerait la base SQLite lors des redémarrages ou mises en veille. Consulte [les tarifs Render](https://render.com/pricing) avant de créer le service.
+Le service de démonstration utilise le plan gratuit. Render le met en veille après 15 minutes sans trafic; le réveil peut prendre environ une minute. Sa base SQLite est temporaire : le catalogue initial est recréé au redémarrage, mais comptes, sessions, favoris, questionnaires sauvegardés et changements admin peuvent disparaître lors d’une mise en veille, d’un redémarrage ou d’un nouveau déploiement. Ce mode convient à une démo, pas à des données importantes. Un déploiement durable exige un stockage persistant payant ou une migration vers une base de données hébergée.
 
 ## Architecture
 
