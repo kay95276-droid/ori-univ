@@ -1,0 +1,26 @@
+{
+  "institutions": [
+    {
+      "name": "Nom officiel de l’établissement",
+      "city": "Ville",
+      "type": "Université privée",
+      "description": "Résumé factuel recoupé",
+      "source": "https://site-officiel.example/fiche",
+      "verifiedAt": "2026-12-31",
+      "status": "draft"
+    }
+  ],
+  "programs": [
+    {
+      "institutionName": "Nom officiel de l’établissement",
+      "name": "Intitulé publié de la formation",
+      "domain": "Informatique et numérique",
+      "level": "Licence",
+      "summary": "Résumé issu de la source",
+      "requirements": "Prérequis explicitement publiés uniquement",
+      "source": "https://site-officiel.example/formation",
+      "verifiedAt": "2026-12-31",
+      "status": "draft"
+    }
+  ]
+}
