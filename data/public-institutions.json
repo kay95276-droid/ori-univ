@@ -1,0 +1,15 @@
+{
+  "verifiedAt": "2026-12-31",
+  "source": "https://enseignement.gouv.ci/index.php/publications/sous-categorie/universites-publiques-28",
+  "institutions": [
+    { "name": "Université Félix Houphouët-Boigny", "city": "Abidjan", "type": "Université publique", "description": "Établissement répertorié par le MESRS.", "source": "https://enseignement.gouv.ci/index.php/publications/sous-categorie/universites-publiques-28", "verifiedAt": "2026-12-31" },
+    { "name": "Université Nangui Abrogoua", "city": "Abidjan", "type": "Université publique", "description": "Établissement répertorié par le MESRS.", "source": "https://enseignement.gouv.ci/index.php/publications/sous-categorie/universites-publiques-28", "verifiedAt": "2026-12-31" },
+    { "name": "Université Alassane Ouattara", "city": "Bouaké", "type": "Université publique", "description": "Établissement répertorié par le MESRS.", "source": "https://enseignement.gouv.ci/index.php/publications/sous-categorie/universites-publiques-28", "verifiedAt": "2026-12-31" },
+    { "name": "Université Jean Lorougnon Guédé", "city": "Daloa", "type": "Université publique", "description": "Établissement répertorié par le MESRS.", "source": "https://enseignement.gouv.ci/index.php/publications/sous-categorie/universites-publiques-28", "verifiedAt": "2026-12-31" },
+    { "name": "Université Péléforo Gon Coulibaly", "city": "Korhogo", "type": "Université publique", "description": "Établissement répertorié par le MESRS.", "source": "https://enseignement.gouv.ci/index.php/publications/sous-categorie/universites-publiques-28", "verifiedAt": "2026-12-31" },
+    { "name": "Université de Man", "city": "Man", "type": "Université publique", "description": "Établissement répertorié par le MESRS.", "source": "https://enseignement.gouv.ci/index.php/publications/sous-categorie/universites-publiques-28", "verifiedAt": "2026-12-31" },
+    { "name": "Université Virtuelle de Côte d’Ivoire", "city": "Abidjan", "type": "Université publique", "description": "Établissement répertorié par le MESRS.", "source": "https://enseignement.gouv.ci/index.php/publications/sous-categorie/universites-publiques-28", "verifiedAt": "2026-12-31" },
+    { "name": "Université de San-Pédro", "city": "San-Pédro", "type": "Université publique", "description": "Établissement répertorié par le MESRS.", "source": "https://enseignement.gouv.ci/index.php/publications/sous-categorie/universites-publiques-28", "verifiedAt": "2026-12-31" },
+    { "name": "Université de Bondoukou", "city": "Bondoukou", "type": "Université publique", "description": "Établissement répertorié par le MESRS.", "source": "https://enseignement.gouv.ci/index.php/publications/sous-categorie/universites-publiques-28", "verifiedAt": "2026-12-31" }
+  ]
+}
