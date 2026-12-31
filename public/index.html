@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101d2b"><meta name="description" content="Explore les établissements et formations de l’enseignement supérieur en Côte d’Ivoire avec ORI-UNIV.">
+  <title>ORI-UNIV — Ton avenir, mieux orienté</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#accueil" aria-label="ORI-UNIV, accueil"><span class="brand-mark">O</span><span>ORI<span class="brand-accent">·</span>UNIV</span></a><nav id="main-nav" aria-label="Navigation principale"><a href="#etablissements">Établissements</a><a href="#formations">Formations</a><a href="#test">Test d’affinité</a><a href="#comparateur">Comparer <span id="compare-count" class="nav-count">0</span></a><a id="admin-link" class="hidden" href="#admin">Administration</a></nav><div class="nav-actions"><span id="user-greeting"></span><button id="auth-button" class="button button-quiet">Se connecter</button><button id="menu-button" class="menu-button" aria-label="Ouvrir le menu">☰</button></div></header>
+<main id="app" tabindex="-1"><div class="loading">Chargement d’ORI-UNIV…</div></main>
+<dialog id="auth-dialog" class="dialog"><form id="auth-form" method="dialog"><button class="dialog-close" value="cancel" aria-label="Fermer">×</button><p class="eyebrow">TON ESPACE PERSONNEL</p><h2 id="auth-title">Content de te revoir.</h2><p class="muted" id="auth-subtitle">Connecte-toi pour retrouver tes favoris.</p><div id="name-field" class="field hidden"><label for="auth-name">Nom complet</label><input id="auth-name" autocomplete="name"></div><div class="field"><label for="auth-email">Adresse e-mail</label><input id="auth-email" type="email" autocomplete="email" required></div><div class="field"><label for="auth-password">Mot de passe</label><input id="auth-password" type="password" minlength="10" autocomplete="current-password" required></div><p id="auth-error" class="form-error" role="alert"></p><button class="button button-primary full" id="auth-submit" value="submit">Se connecter</button><button type="button" class="text-button" id="auth-switch">Créer un compte</button></form></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<footer><div class="footer-brand"><a class="brand" href="#accueil"><span class="brand-mark">O</span><span>ORI<span class="brand-accent">·</span>UNIV</span></a><p>Mieux informé·e pour choisir la suite.</p></div><div class="footer-note"><span>Les informations de catalogue affichent leur source et leur date de vérification.</span><span>La compatibilité exprime des intérêts déclarés, jamais une admissibilité ou un diagnostic.</span></div><span class="copyright">© 2026 ORI-UNIV</span></footer>
+</body>
+</html>
